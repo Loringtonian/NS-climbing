@@ -30,7 +30,7 @@
 | **Campaign PDA** (mainnet, LIVE) | `B5MmhcNPzqJgFZ9fP8Ntrdr4UTZAtUb8xgVZfLi8yQXd` |
 | Campaign ID (string) | `send-climbing` · deadline **2027-01-08** (180 days, capped in code) |
 | **Circle USDC (mainnet mint)** | `EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v` |
-| Deployer / organizer key | `84PE7wqGnj5bBJkcLzB3LviriK5XgF5fUU3VmTjhkss2` (0.24 SOL left; the 2.23 SOL of program rent is permanently unrecoverable: the upgrade authority was burned on 11 Jul 2026) |
+| Deployer / organizer key | `84PE7wqGnj5bBJkcLzB3LviriK5XgF5fUU3VmTjhkss2` (0.24 SOL left; the 2.23 SOL of program rent is permanently unrecoverable: the upgrade authority was burned on 12 Jul 2026) |
 | Audited binary sha256 | `facd1bb3b9e6a1f2d9041a2d81c48d904f3ac392cc16211bae482e9d2b190fa5` (296,544 B) |
 | Program keypair file (local, gitignored) | `escrow/target/deploy/ns_climb_escrow-keypair.json` |
 | Cheer board PDA (devnet ER, live) | `4iYYde668p6FBr9cEsa3L6JZf52DqJBZusvnKbXkEC1C` |

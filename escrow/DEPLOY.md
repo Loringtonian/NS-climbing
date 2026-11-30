@@ -117,7 +117,7 @@ One-time, at current rent parameters (`solana rent`, measured 2026-07-11):
 **Bottom line: ~2.0 SOL (tight) or ~3.95 SOL (default headroom), one-time.**
 Rent is a refundable deposit: `solana program close` later reclaims the
 programdata rent to the authority (which also bricks the program — end-of-life
-only). Only while an upgrade authority exists: burning it with --final (done 11 Jul
+only). Only while an upgrade authority exists: burning it with --final (done 12 Jul
 2026) forfeits this rent forever. Each depositor pays their own ~0.0015 SOL receipt rent and gets it back
 on withdraw/refund (receipt closes to them).
 
