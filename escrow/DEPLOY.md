@@ -9,7 +9,7 @@ QR goes on the wall.** Devnet instructions kept further down for reference only.
 1. Lorin sends SOL to the deployer wallet `84PE7wqGnj5bBJkcLzB3LviriK5XgF5fUU3VmTjhkss2`
    (`~/.config/solana/id.json`). **Send 2.5 SOL** — breakdown: programdata rent
    2.2284 (deploy `--max-len 320000`, ~12% upgrade cushion; reclaimable via
-   `solana program close` at end-of-life) + 0.0011 program account + ~0.005
+   `solana program close` at end-of-life, only while an upgrade authority exists; burning it with --final forfeits this rent forever) + 0.0011 program account + ~0.005
    campaign+vault rent + fees + slack. Tight alternative (`MAX_LEN=285480`):
    1.9881 rent → 2.2 SOL send, but zero room to ever patch the program.
 2. On Lorin's explicit go: `GOAL_USDC=<real goal> BUILDOUT=<address> bash scripts/mainnet_go.sh`
@@ -117,7 +117,8 @@ One-time, at current rent parameters (`solana rent`, measured 2026-07-11):
 **Bottom line: ~2.0 SOL (tight) or ~3.95 SOL (default headroom), one-time.**
 Rent is a refundable deposit: `solana program close` later reclaims the
 programdata rent to the authority (which also bricks the program — end-of-life
-only). Each depositor pays their own ~0.0015 SOL receipt rent and gets it back
+only). Only while an upgrade authority exists: burning it with --final (done 11 Jul
+2026) forfeits this rent forever. Each depositor pays their own ~0.0015 SOL receipt rent and gets it back
 on withdraw/refund (receipt closes to them).
 
 Mainnet switch checklist:
